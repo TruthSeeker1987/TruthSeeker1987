@@ -15,8 +15,7 @@ A collection of software, learning, and creative projects developed under Nautic
 ## Games and Creative Projects
 
 - **The Remnant Road** — A cooperative role-playing game about survival, justice, mercy, and restoration.
-- **By Starlight & Compass** — A podcast exploring thoughtful conversations and meaningful questions.
-- **Audience-Driven Interactive Play** — Theatre shaped by audience choices at key moments.
-- **Four-Sided Play** — A suspense play told across four connected stages.
+
+**Other projects are in processing as well.
 
 Project code is kept in private repositories while development continues.
